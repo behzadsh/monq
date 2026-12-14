@@ -3,7 +3,7 @@ module github.com/behzadsh/monq
 go 1.26.0
 
 require (
-	go.mongodb.org/mongo-driver/v2 v2.10.0
+	go.mongodb.org/mongo-driver/v2 v2.10.1
 	golang.org/x/tools v0.53.0
 )
 
